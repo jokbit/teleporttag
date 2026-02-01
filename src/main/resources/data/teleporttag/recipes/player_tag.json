@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Teleport Tag",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "teleporttag:blank_tag"
+    },
+    {
+      "item": "minecraft:compass"
+    }
+  ],
+  "result": {
+    "item": "teleporttag:player_tag"
+  },
+  "show_notification": true
+}

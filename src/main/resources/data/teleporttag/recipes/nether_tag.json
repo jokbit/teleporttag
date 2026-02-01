@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "Teleport Tag",
+  "category": "misc",
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "F": {
+      "item": "minecraft:flint"
+    },
+    "B": {
+      "item": "teleporttag:blank_tag"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "FBI",
+    "OOO"
+  ],
+  "result": {
+    "item": "teleporttag:nether_tag"
+  },
+  "show_notification": true
+}

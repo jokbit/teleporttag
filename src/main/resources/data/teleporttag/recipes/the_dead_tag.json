@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "Teleport Tag",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "teleporttag:blank_tag"
+    },
+    {
+      "item": "minecraft:recovery_compass"
+    }
+  ],
+  "result": {
+    "item": "teleporttag:the_dead_tag"
+  },
+  "show_notification": true
+}
